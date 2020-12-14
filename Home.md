@@ -13,14 +13,20 @@ Technical support: The customer has a product technical error, in this case, ask
 Efficient Processes: Make processes more streamlined and transparent by synchronizing between functions, roles, and departments.
 Booking: A virtual assistant can respond to a consumer through messages, web, SMS or email and update them on the status of their existing reservation, make changes to the reservation, process related payments or refunds, send proactive notifications and provide detailed information on their itinerary.
 ## Features
-a. NLP Text Search : Virtual assistant concentrates on NLP and NLU. Understands the slang that is used
+### a. NLP Text Search : 
+Virtual assistant concentrates on NLP and NLU. Understands the slang that is used
 in everyday conversation and analyses the sentiments to enhance a better set of communication.
-b. FAQ voice assistant : FAQ voice assistant is a voice assistant that provides a list of questions and answers relating to a particular subject.
-c. Conversations voice assistant : Conversations voice assistant is a voice assistant that provides conversational services based on a subject.
-d. Speech conversations (STT,TTS) : It provides conversational services such as speech to text and text to speech.
-e. Integration with Enterprise Systems : It provides administrative service to clients. Such as scheduling appointments, making phone calls, making travel arrangements, managing email accounts etc.
-f. Rich Conversations : Rich conversation is a conversation that can use different features such as images, videos, buttons, forms etc.
-a) Images:Imagescanbesentorreceivedduringconversations.
+### b. FAQ voice assistant :
+ FAQ voice assistant is a voice assistant that provides a list of questions and answers relating to a particular subject.
+### c. Conversations voice assistant :
+ Conversations voice assistant is a voice assistant that provides conversational services based on a subject.
+### d. Speech conversations (STT,TTS) : 
+It provides conversational services such as speech to text and text to speech.
+### e. Integration with Enterprise Systems : 
+It provides administrative service to clients. Such as scheduling appointments, making phone calls, making travel arrangements, managing email accounts etc.
+### f. Rich Conversations :
+ Rich conversation is a conversation that can use different features such as images, videos, buttons, forms etc.
+a) Images:Images can be sent or received during conversations.
 b) Buttons:Buttonscanprovidedifferentfunctionalitiesasperthefeatureofthebutton. c) Videos:Videoscanbesentorreceivedduringconversations
 d) Forms: Forms help to give visible shape or configuration of something.
 ## Technical Requirement
